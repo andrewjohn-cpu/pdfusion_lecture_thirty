@@ -1,0 +1,14 @@
+css:
+-padding, margin
+-positioning: static, 
+
+-padding: move the child elements within the parent/main element(padding-left, padding-right, padding-top, padding-bottom)
+-margin: move the parent within the larger-parent(margin-top, margin-bottom, margin-right, margin-left)
+
+-positioning: static, relative, absolute, fixed, sticky(top, left, right, bottom)
+-static - default positioning/normal flow
+-relative - relates to static position, but you can utilize positioning concepts: top, left, right, bottom
+-absolute - isolate an item from the normal flow
+-fixed - isolate an item from the normal flow(z-index)
+-sticky - have item stick at the top after a scroll.
+
